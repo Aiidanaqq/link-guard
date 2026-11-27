@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>LinkGuard</title>
+  <link rel="stylesheet" href="blocked.css">
+</head>
+<body>
+  <main class="card" id="card" data-verdict="fraud">
+    <div class="badge" aria-hidden="true">!</div>
+    <h1 id="title" data-i18n="fraudTitle">Мошеннический сайт заблокирован</h1>
+    <p class="domain" id="domain"></p>
+    <p class="lead" id="lead" data-i18n="fraudLead"></p>
+
+    <section aria-labelledby="reasons-title">
+      <h2 id="reasons-title" data-i18n="reasonsTitle">Почему:</h2>
+      <ul id="reasons"></ul>
+    </section>
+
+    <div class="actions">
+      <button type="button" class="primary" id="close" data-i18n="close">Закрыть страницу</button>
+      <button type="button" class="secondary" id="proceed" data-i18n="proceed" hidden>Всё равно открыть</button>
+      <button type="button" class="link" id="report" data-i18n="reportMistake">Это ошибка</button>
+    </div>
+    <p class="status" id="status" role="status" aria-live="polite"></p>
+  </main>
+  <script type="module" src="blocked.js"></script>
+</body>
+</html>

@@ -1,0 +1,22 @@
+{
+  "manifest_version": 3,
+  "name": "LinkGuard",
+  "version": "0.1.0",
+  "description": "Блокирует мошеннические ссылки из Telegram и других мессенджеров. Алдамчы шилтемелерди бөгөттөйт.",
+  "permissions": ["webNavigation", "storage", "alarms", "declarativeNetRequestWithHostAccess"],
+  "host_permissions": ["<all_urls>"],
+  "background": {
+    "service_worker": "background.js",
+    "type": "module"
+  },
+  "action": {
+    "default_title": "LinkGuard",
+    "default_popup": "popup.html"
+  },
+  "web_accessible_resources": [
+    {
+      "resources": ["blocked.html", "blocked.css", "blocked.js", "i18n.js"],
+      "matches": ["<all_urls>"]
+    }
+  ]
+}
